@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://wa.me/919205429871?text=Hi%20Dr.%20Sheetal%2C%20I%20found%20out%20about%20you%20and%20would%20like%20to%20book%20a%20consultation.%0A%0AMy%20concern%20is%3A%0A%0AMy%20DOB%3A%20%0A%0APreferred%20mode%3A%20Delhi%20%2F%20Online%20enquiry%0A%0APreferred%20Date%20%26%20time%3A",
+      "permanent": false
+    }
+  ]
+}
